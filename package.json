@@ -1,0 +1,11 @@
+{
+  "name": "pig-cursor-provider",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Use the official Cursor CLI as a read-only model provider in PiG.",
+  "pi": {
+    "extensions": [
+      "extensions/cursor-provider"
+    ]
+  }
+}
